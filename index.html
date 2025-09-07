@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CavApp - Registrasi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="register-container">
+    <!-- LOGO -->
+    <div class="logo">
+      <img src="https://dummyimage.com/200x80/007bff/ffffff&text=CavApp" alt="CavApp Logo" />
+    </div>
+
+    <!-- FORM REGISTER -->
+    <h2>Registrasi Akun</h2>
+    <form id="registerForm">
+      <div class="form-group">
+        <input type="text" id="nama" placeholder="Nama Lengkap" required />
+      </div>
+      <div class="form-group">
+        <input type="text" id="hp" placeholder="Nomor HP" required />
+      </div>
+      <div class="form-group">
+        <input type="text" id="kode" placeholder="Kode Verifikasi" required />
+        <button type="button" id="kirimKode">Kirim Kode</button>
+      </div>
+      <div class="form-group">
+        <input type="password" id="password" placeholder="Password" required />
+      </div>
+      <div class="form-group">
+        <button type="submit">Daftar</button>
+      </div>
+    </form>
+    <p class="note">Dengan mendaftar, kamu setuju dengan <a href="#">Syarat & Ketentuan</a>.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
